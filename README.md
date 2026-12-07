@@ -6,7 +6,7 @@
 brew install outvolt/tap/outvolt
 ```
 
-This also installs the `outvolt` command line tool. Outvolt updates itself; `brew upgrade` follows it.
+The first time, Homebrew may ask you to trust the tap ([why](https://docs.brew.sh/Tap-Trust)). This also installs the `outvolt` command line tool. Outvolt updates itself; `brew upgrade` follows it.
 
 To remove it, settings and caches included:
 
