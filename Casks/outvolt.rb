@@ -1,6 +1,6 @@
 cask "outvolt" do
-  version "1.0.9,18"
-  sha256 "8751428d8ab15e7600d65f30491220eb86372e2961c26d96526316e48be77f5a"
+  version "1.0.10,19"
+  sha256 "629e33a4b1a8c5cce47ff80beca1865a4adced5a67d7b0d019959dd40fd5021e"
 
   url "https://outvolt.app/downloads/Outvolt-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Outvolt"
