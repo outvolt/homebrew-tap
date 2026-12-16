@@ -1,6 +1,6 @@
 # Outvolt for Homebrew
 
-[Outvolt](https://outvolt.app/) opens, edits and compares archives on the Mac like ordinary folders, in a two-pane file manager. macOS 14 or later, Apple silicon.
+[Outvolt](https://outvolt.app/) opens, edits and compares archives on the Mac like ordinary folders, in a two-pane file manager, and frees disk space with APFS compression ([Compact](https://outvolt.app/compact)). macOS 14 or later, Apple silicon.
 
 ```sh
 brew install outvolt/tap/outvolt
